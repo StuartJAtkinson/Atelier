@@ -1,0 +1,36 @@
+{
+  "suite": "Atelier",
+  "silos": [
+    {
+      "id": "oikos",
+      "name": "Atelier-Oikos",
+      "domain": "habitat_and_compute",
+      "repos": ["Atelier-Oikos", "homelab-designer", "shellmap"],
+      "feeds": ["home-assistant", "homebox", "netbox", "librenms", "scanopy", "kutt"]
+    },
+    {
+      "id": "nidus",
+      "name": "Atelier-Nidus",
+      "domain": "body_and_health",
+      "repos": ["traintenance"]
+    },
+    {
+      "id": "nous",
+      "name": "Atelier-Nous",
+      "domain": "mind_and_self",
+      "repos": ["multitudes", "blackbook", "Atelier-Catalyst"]
+    },
+    {
+      "id": "harness",
+      "name": "Atelier-Harness",
+      "domain": "agent_orchestration",
+      "repos": ["Atelier-Harness", "Atelier-Synthesis", "Atelier-Model-Lab", "Atelier-Anarchist"]
+    },
+    {
+      "id": "standard",
+      "name": "atelier-style-guide",
+      "domain": "design_and_waterfall_standard",
+      "repos": ["atelier-style-guide"]
+    }
+  ]
+}
