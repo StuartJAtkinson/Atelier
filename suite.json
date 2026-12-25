@@ -18,7 +18,7 @@
       "id": "nous",
       "name": "Atelier-Nous",
       "domain": "mind_and_self",
-      "repos": ["multitudes", "blackbook", "Atelier-Catalyst"]
+      "repos": ["multitudes", "Atelier-Nexus", "Atelier-Catalyst"]
     },
     {
       "id": "harness",
